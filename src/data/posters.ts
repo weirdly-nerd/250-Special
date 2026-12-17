@@ -1,0 +1,275 @@
+export type PavementZone = "concrete" | "asphalt-dappled" | "crosswalk" | "concrete-beam";
+
+export interface PosterItem {
+  id: string;
+  indexLabel: string;
+  title: string;
+  shortTitle: string;
+  category: string;
+  client: string;
+  subtitlePrefix: string;
+  year: string;
+  dotColor: string;
+  description: string;
+  format: string;
+  print: string;
+  run: string;
+  paper: string;
+  streetIndex: number;
+  restAngle: number;
+  restOffsetX: number;
+  curlExit: boolean;
+  isCluster?: boolean;
+  zone: PavementZone;
+  restCurlCorner: "br" | "bl" | "tr";
+  airDrag: {
+    driftX: number;
+    swayAmp: number;
+    tumbleZ: number;
+    tumbleY: number;
+  };
+}
+
+export const POSTERS: PosterItem[] = [
+  {
+    id: "weirdly-nerd",
+    indexLabel: "01",
+    title: "Weirdly Nerd",
+    shortTitle: "Weirdly Nerd",
+    category: "Jack of All Trades",
+    client: "Jay Suryawanshi",
+    subtitlePrefix: "Multidisciplinary Portfolio",
+    year: "2026",
+    dotColor: "#d4d0c5",
+    description:
+      "A Jack of All Trades, Mastering the Art of Building Things. Moving fluidly across software engineering, product design, agentic AI, cybersecurity, and tactile hardware experiments—open for 2027 collaborations.",
+    format: "WebGL / Three.js",
+    print: "GSAP + Paper-Cut Physics",
+    run: "Edition 2026 · 2027",
+    paper: "Vite · React · Cloudflare",
+    streetIndex: 0,
+    restAngle: -0.105,
+    restOffsetX: 0.02,
+    curlExit: true,
+    zone: "concrete",
+    restCurlCorner: "br",
+    airDrag: { driftX: 1.25, swayAmp: 0.25, tumbleZ: 0.44, tumbleY: 0.55 },
+  },
+  {
+    id: "solarch",
+    indexLabel: "02",
+    title: "Solarch",
+    shortTitle: "Solarch",
+    category: "Developer Platform",
+    client: "40,000+ Downloads",
+    subtitlePrefix: "TypeScript Backend-as-a-Service",
+    year: "2026",
+    dotColor: "#e04a3f",
+    description:
+      "Went from experimenting on side builds to shipping real software for actual people. Scaled Solarch past 40,000+ downloads—mastering developer experience, cloud console architecture, and product growth at scale.",
+    format: "TypeScript BaaS",
+    print: "React · Node · PostgreSQL",
+    run: "40,000+ Downloads",
+    paper: "Cloud Console + SDK",
+    streetIndex: 1,
+    restAngle: 0.115,
+    restOffsetX: -0.02,
+    curlExit: true,
+    zone: "concrete",
+    restCurlCorner: "bl",
+    airDrag: { driftX: -1.05, swayAmp: -0.22, tumbleZ: -0.5, tumbleY: -0.45 },
+  },
+  {
+    id: "thryvane",
+    indexLabel: "03",
+    title: "Thryvane",
+    shortTitle: "Thryvane",
+    category: "Design Intelligence",
+    client: "Design Systems",
+    subtitlePrefix: "Deterministic Token Engine",
+    year: "2026",
+    dotColor: "#6e8253",
+    description:
+      "Deterministic design token compiler, component state matrix, and WCAG contrast auditor. Translating visual perception and tactile materials into W3C DTCG tokens and production UI systems.",
+    format: "W3C DTCG Engine",
+    print: "TypeScript · Playwright",
+    run: "19 Compiled Artifacts",
+    paper: "WCAG AA / AAA Audited",
+    streetIndex: 2,
+    restAngle: -0.21,
+    restOffsetX: 0.01,
+    curlExit: true,
+    zone: "concrete",
+    restCurlCorner: "br",
+    airDrag: { driftX: -0.68, swayAmp: 0.58, tumbleZ: -0.62, tumbleY: 0.42 },
+  },
+  {
+    id: "agentic-runtime",
+    indexLabel: "04",
+    title: "Agentic AI",
+    shortTitle: "Agentic AI",
+    category: "AI & MCP Systems",
+    client: "Autonomous Workflows",
+    subtitlePrefix: "Runtime Traces & Eval Pipeline",
+    year: "2026",
+    dotColor: "#bdbab2",
+    description:
+      "Execution traces, eval metrics, and routing latency pipelines engineered for autonomous multi-agent workflows—pairing Model Context Protocol (MCP) servers with Cloudflare Workers and Pages.",
+    format: "MCP + Agent SDK",
+    print: "Workers · Hono · Telemetry",
+    run: "Real-Time Evals",
+    paper: "TypeScript · Edge Runtime",
+    streetIndex: 3,
+    restAngle: 0.075,
+    restOffsetX: -0.03,
+    curlExit: true,
+    zone: "asphalt-dappled",
+    restCurlCorner: "br",
+    airDrag: { driftX: 0.92, swayAmp: -0.32, tumbleZ: 0.42, tumbleY: 0.46 },
+  },
+  {
+    id: "jack-of-things",
+    indexLabel: "05",
+    title: "Jack of Things",
+    shortTitle: "Jack of Things",
+    category: "Hardware & Robotics",
+    client: "Soldering · CAD · PCB",
+    subtitlePrefix: "DIY Bots & Electronics",
+    year: "2025",
+    dotColor: "#dcdad3",
+    description:
+      "From wires and circuit boards at the soldering bench in 2016 to homemade robot cars with yellow wheels, servos, driver boards, CAD assemblies, and custom PCBs where code meets physical motion.",
+    format: "CAD · PCB · IoT",
+    print: "Soldering & Microcontrollers",
+    run: "10+ Hardware Prototypes",
+    paper: "FR-4 Copper · Custom Chassis",
+    streetIndex: 4,
+    restAngle: 0.0,
+    restOffsetX: 0.0,
+    curlExit: true,
+    isCluster: true,
+    zone: "asphalt-dappled",
+    restCurlCorner: "tr",
+    airDrag: { driftX: -0.75, swayAmp: 0.35, tumbleZ: -0.45, tumbleY: 0.42 },
+  },
+  {
+    id: "hackathons",
+    indexLabel: "06",
+    title: "14+ Hackathons",
+    shortTitle: "14+ Hackathons",
+    category: "IIT E-Summit & Pitches",
+    client: "2025 – 2026",
+    subtitlePrefix: "Rapid Prototyping Under Pressure",
+    year: "2026",
+    dotColor: "#e2583d",
+    description:
+      "Competed across 14+ hackathons in 2025–2026 and pitched Solarch to investors at IIT E-Summit—turning raw engineering builds into working prototypes and compelling product vision under tight clocks.",
+    format: "24h–48h Sprints",
+    print: "Investor Decks & Live Demos",
+    run: "14+ Events · IIT E-Summit",
+    paper: "Zero-to-One Execution",
+    streetIndex: 5,
+    restAngle: -0.11,
+    restOffsetX: 0.02,
+    curlExit: true,
+    zone: "crosswalk",
+    restCurlCorner: "bl",
+    airDrag: { driftX: -1.18, swayAmp: -0.2, tumbleZ: -0.54, tumbleY: -0.48 },
+  },
+  {
+    id: "paper-cut-motion",
+    indexLabel: "07",
+    title: "Paper-Cut Craft",
+    shortTitle: "Paper-Cut Craft",
+    category: "Developer & Designer",
+    client: "Weirdly Nerd Studio",
+    subtitlePrefix: "Interactive Shaders & Motion",
+    year: "2026",
+    dotColor: "#db4b92",
+    description:
+      "Where full-stack engineering meets tactile product design. Mascot cutouts, torn-paper seams, real-time cloth curl, and GSAP + Lenis choreography built so the web feels physical.",
+    format: "Three.js + GSAP",
+    print: "Procedural Canvas + Shaders",
+    run: "60 fps Interactive",
+    paper: "Tactile Digital Cardstock",
+    streetIndex: 6,
+    restAngle: 0.19,
+    restOffsetX: -0.02,
+    curlExit: true,
+    zone: "crosswalk",
+    restCurlCorner: "br",
+    airDrag: { driftX: -1.3, swayAmp: 0.22, tumbleZ: -0.4, tumbleY: -0.52 },
+  },
+  {
+    id: "cybersecurity",
+    indexLabel: "08",
+    title: "Cybersecurity",
+    shortTitle: "Cybersecurity",
+    category: "B.Tech · Tech Club Core",
+    client: "IPS Academy",
+    subtitlePrefix: "Systems, Security & MERN",
+    year: "2025",
+    dotColor: "#d9d3c5",
+    description:
+      "Started B.Tech in Cybersecurity at IPS Academy, joined the Tech Club core team, and mastered the MERN stack—owning databases, auth boundaries, APIs, and resilient backend architecture.",
+    format: "MERN + AppSec",
+    print: "Auth · APIs · Hardening",
+    run: "IPS Academy Core Team",
+    paper: "Full-Stack Security",
+    streetIndex: 7,
+    restAngle: -0.055,
+    restOffsetX: 0.02,
+    curlExit: true,
+    zone: "concrete-beam",
+    restCurlCorner: "br",
+    airDrag: { driftX: -0.58, swayAmp: 0.52, tumbleZ: 0.38, tumbleY: 0.44 },
+  },
+  {
+    id: "atelier-apparel",
+    indexLabel: "09",
+    title: "₹10L Apparel",
+    shortTitle: "₹10L Apparel",
+    category: "Clothing Brand",
+    client: "Co-Founded with Brother",
+    subtitlePrefix: "Brand Identity & Operations",
+    year: "2025",
+    dotColor: "#e56f2e",
+    description:
+      "Co-founded a clothing brand with my brother and scaled it to ₹10L ARR—directing physical packaging, visual identity, Fiverr-honed client taste, marketing, and end-to-end operations.",
+    format: "Brand + Commerce",
+    print: "Packaging & Garment Runs",
+    run: "₹10L ARR Scaled",
+    paper: "Heavyweight Cotton & Print",
+    streetIndex: 8,
+    restAngle: 0.215,
+    restOffsetX: -0.01,
+    curlExit: true,
+    zone: "concrete-beam",
+    restCurlCorner: "bl",
+    airDrag: { driftX: -0.95, swayAmp: -0.28, tumbleZ: -0.46, tumbleY: -0.4 },
+  },
+  {
+    id: "jack-of-hearts",
+    indexLabel: "10",
+    title: "Jack of Hearts",
+    shortTitle: "Jack of Hearts",
+    category: "Cardistry & Cubes",
+    client: "Because Why Stick to One?",
+    subtitlePrefix: "Rhythm, Patterns & Precision",
+    year: "2026",
+    dotColor: "#cbc4b5",
+    description:
+      "From speedsolving 9+ types of Rubik's Cubes with Python experiments to picking up cardistry in November 2026 to challenge coordination, rhythm, and pattern precision—never running out of things to learn.",
+    format: "52-Card Deck",
+    print: "9+ Rubik's Cube Puzzles",
+    run: "Work in Progress",
+    paper: "Air-Cushion Linen Finish",
+    streetIndex: 9,
+    restAngle: -0.13,
+    restOffsetX: 0.02,
+    curlExit: true,
+    zone: "concrete-beam",
+    restCurlCorner: "br",
+    airDrag: { driftX: 0.85, swayAmp: 0.28, tumbleZ: 0.38, tumbleY: 0.44 },
+  },
+];
